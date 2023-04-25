@@ -1,6 +1,6 @@
 # Welcome to the Program Coordinator Wiki!
 
-# General information about this position
+## General information about this position
 
  
 The program Co-Ordinator position can be described as managing the workshops which will be hosted by the CEAS Library throughout the semester.
