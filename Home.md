@@ -54,36 +54,36 @@ Some main tasks can be listed:
     * Access the Link for workshops on [OneStop](https://webapps2.uc.edu/ce/facdev/Workshops/Index/UCL_P)
     * Log in
     * Click on Admin Section:
-    ![admin-section](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\admin-section.png)
+    ![admin-section](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/admin-section.png)
     * Hit "Course" Option to schedule new workshops belongs to the existed course / create new course
-    ![course-option](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\course-option.png)
+    ![course-option](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course-option.png)
     * Put the workshops' name on the keyword -> hit "Filter" Button.
     Take Python as an example
-    ![filter](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\filter.png)
+    ![filter](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/filter.png)
         * A list of related workshops courses will appear
-        ![list](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\list.png)
+        ![list](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/list.png)
         * Edit Button: Use to edit the contents of the workshop Course
-        ![edit-blue](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\edit-blue.png)
+        ![edit-blue](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/edit-blue.png)
         * Presents Workshops: Show scheduled workshops belonging to the course
-        ![present-workshop](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\present-workshop.png)
+        ![present-workshop](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/present-workshop.png)
         * Add button: Add new workshops belonging to that course. (most used button)
-        ![add](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\add.png)
+        ![add](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add.png)
     
     * Add new upcoming workshops -> hit the add button next to the course that is needed to be created. Ex:
-    ![upcoming](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\upcoming.png)
+    ![upcoming](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/upcoming.png)
     * This will lead you to the new page of creating a new workshop on an existing course. This page will have two sections: the course info and the workshop info. If the workshop is brand new, just create a new course for it first.
         1. Course Info:
-        ![course-info](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\course-info.png)
+        ![course-info](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course-info.png)
             This section does not need changing since it is the original and basic information about the workshop (which belongs to the created course). Important: if you make any changes to this section during creating a workshop, it will make the same changes to the other existing workshops in the same course instead of creating just 1 new workshop with a new description.
         2. Workshop Info:
             1. *Category:*
-                ![category](Instructional Images/category.png)
+                ![category](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/category.png)
                 Click on 'Pick a Category' and make sure 'UC Libraries - Main campus Libraries' to be chosen
             2.  *Start & End Date & Time:*
-                ![start-end](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\start-end.png)
+                ![start-end](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/start-end.png)
                 Fill in the blank with the date and time of the workshop. Mostly our workshop will start and end on the same day and last 2-3 hours. Time can be filled with a 12-hour or 24-hour format.
             3. *Instructors:*
-                ![add-instructor](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\add-instructor.png)
+                ![add-instructor](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add-instructor.png)
                 This is not a marked section but needed to be filled before the workshop published.
                 Tap on 'Select an instructor. Type out the name of the instructor who is in charge of the workshop ( in this case it is "Kranthi"). Hit Enter. In case you cannot find the name of the new instructor here, please contact Mark.
                 Then the name of the instructor will be displayed. **Don't forget to hit *'Add instructor'* to finish choosing the instructor and upload your result onto the system.** This is the final result when your progress is saved.
@@ -102,31 +102,31 @@ Some main tasks can be listed:
 1. Log in with your UC account and access the [OneStop Link](https://webapps2.uc.edu/ce/facdev/Workshops/Index/UCL_P)
 2. Click on Admin Section:
 3. Hit the "Course" Option to schedule new workshops belonging to the existing course / create a new course
-![course](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\course.png)
+![course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course.png)
 - The 'Add a course' button is to add a new course
 ![add-a-course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add-a-course.png)
 - The 'Add New Course' page pops up
     - Course name: Filled with the name of the course
     - Course Type: Click 'Pick a Course Type' -> Scroll down and choose the last option 'Workshop'
     - Description: This will be filled with the description of the workshop. Please contact the in-charge instructor to ask for a description.
-    ![description](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\description.png)
+    ![description](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/description.png)
     - Click the 'Create' button to complete creating a new course. A new course can be found by putting the keywords for the name of the course onto the search block.
-    ![create](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\create.png)
+    ![create](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/create.png)
 
 ## Getting the attendance lists (excel sheet) from OneStop for the upcoming workshop
 1. Log in with your UC account and access the [OneStop Link](https://webapps2.uc.edu/ce/facdev/Workshops/Index/UCL_P)
 2. Click on Admin Section.
 3. Hit "Upcoming Workshops" to access the page containing information and stats about the upcoming workshops.
-![upcoming-workshops](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\upcoming-workshops.png)
+![upcoming-workshops](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/upcoming-workshops.png)
 
 - Find the workshop that you want to pull out the stats such as a list of upcoming attendance. For example, I want to take out the stats from the attendance list of the upcoming "Intro to Python part 2" Workshop.
-![intro-to-python-p2](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\intro-to-python-p2.png)
-- ![i](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\i.png): This button can be used to look at the information about the course
-- ![edit-green](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\edit-green.png): This button will lead you to the page of the workshop where you can make changes to the content and the 
-- ![present-workshop](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\present-workshop.png): This button will lead you to a new page of a list of a attendance for the upcoming workshops
+![intro-to-python-p2](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/intro-to-python-p2.png)
+- ![i](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/i.png): This button can be used to look at the information about the course
+- ![edit-green](C[:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/)edit-green.png): This button will lead you to the page of the workshop where you can make changes to the content and the 
+- ![present-workshop](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/present-workshop.png): This button will lead you to a new page of a list of a attendance for the upcoming workshops
 4. Hit the last button to open the attendance list
 5. Hit the button "Export to Excel" to get the file of attendance List of the workshop.
-![export-to-excel-button](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\export-to-excel-button.png)
+![export-to-excel-button](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/export-to-excel-button.png)
 
 Use the [attendance combiner]() to combine the attendance list of every workshop in the series into one master list and use that master list to send out email/reminder for the whole workshop series.
 
@@ -134,31 +134,31 @@ Use the [attendance combiner]() to combine the attendance list of every workshop
 1. Log in Outlook with your UC account.
 2. You can access the link below to the link storage in the [LIB group form](https://www.office.com/launch/forms/groupforms?auth=2&groupId=8534cc48-f048-4354-90cf-5d8903fcded). (make sure that Mark has added you to the teams.)
 3. Hit "New Group Quiz" to create a new form
-![new-group-quiz](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\new-group-quiz.png)
+![new-group-quiz](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/new-group-quiz.png)
 - Another good way to build a form is to adjust and update the old one. You can copy and reuse a form in the extension by click the dot next to the name of the form when you hover it:
-![python-workshop-series](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\python-workshop-series.png)
+![python-workshop-series](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/python-workshop-series.png)
 
 4. Click on the new form and update the information:
   - Title and sub-title: The title is also the name of the form.
-    ![title](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\title.png)
+    ![title](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/title.png)
   - Below are the questions and survey that you want to get the answer from.
-    ![stars](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\stars.png)
-  - ![copy](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\copy.png)Copy button: use this to create a copy of the current question 
-  - ![delete](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\delete.png)Delete button: use this to delete the current question
-  - ![move](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\move.png)Move backward/ forward: Move the question backward or forward
-  - ![required](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\required.png)Requirement button: turn on this one if you want the question is required (has to be answered to be submitted)
+    ![stars](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/stars.png)
+  - ![copy](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/copy.png)Copy button: use this to create a copy of the current question 
+  - ![delete](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/delete.png)Delete button: use this to delete the current question
+  - ![move](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/move.png)Move backward/ forward: Move the question backward or forward
+  - ![required](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/required.png)Requirement button: turn on this one if you want the question is required (has to be answered to be submitted)
 
 - Personal tips to build a feedback form: The feedback form has to be as simple as possible since no one wants to spend much time filling out a feedback form if not required.  Questions that need to type in are not "favorited" by the attendance. Try to limit the number of the long/ short answers question or don't turn them into required questions. 
 1. After building a feedback form, hit "Collect responses" (in the right corner)
-![collect-responses](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\collect-responses.png)
+![collect-responses](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/collect-responses.png)
 
    - Click on the arrow under "Send and collect responses" as below and choose " Anyone can respond". This allows people/ attendants to easily fill out the form without any sign-in step.
-    [![anyone-can-respond](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\anyone-can-respond.png)](https://www.youtube.com/watch?v=9QZ0pZyXzgU)
+    [![anyone-can-respond](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/anyone-can-respond.png)](https://www.youtube.com/watch?v=9QZ0pZyXzgU)
    - Choose "shorten URL" to have a shorter link to send out. Scroll down to see the button below. It is the QR Code button.
-    [qr-code-generate](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\qr-code-generate.png)
+    [qr-code-generate](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/qr-code-generate.png)
 
    - After clicking on that, hit Download button and send the png (image file) of the QR code to Kranthi to put it on the Workshop page.
-    ![qr-code](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\qr-code.png)
+    ![qr-code](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/qr-code.png)
 
 ## Grant access to the form via Outlook account.
    - Log in out-look with your UC account.
@@ -166,9 +166,9 @@ Use the [attendance combiner]() to combine the attendance list of every workshop
    - You can access the link below to the link storage in the [LIB group form](https://www.office.com/launch/forms/groupforms?auth=2&groupId=8534cc48-f048-4354-90cf-5d8903fcded) (make sure that Mark has added you to the teams.)
 
    - Click on the form you want to share to open it. Find the extension part on the right corner of the form (as below). Hit "Collaborate or Duplicate".
-    ![extension](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\extension.png)
+    ![extension](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/extension.png)
    - Hit " Get a link to collaborate" under "Share to collaborate" to share it. Copy the link and share it in the group for everyone to view it.
-    ![get-a-link](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\get-a-link.png)
+    ![get-a-link](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/get-a-link.png)
 
 ## Preparing and sending promotional emails:
 
@@ -182,11 +182,11 @@ Steps:
 - Make changes to the content of the email
     1. The first part is the summary of the upcoming events and workshop of the library
     2. The second part is the content of each workshop with time, location and link to sign up
-    ![workshop](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\workshop.png)
+    ![workshop](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/workshop.png)
 
-    ![workshop-title](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\workshop-title.png): This should be replaced with the name and the link to the OneStop registration.
-        ![the-date](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\the-date.png): This should be replaced with the date, time and location of the upcoming workshops. Make sure it to be correct and similar to the information on OneStop
-        ![content](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\content.png): should be replaced with the content of the workshop on the OneStop and The instructor's name should be attached to the email of the instructor.
+    ![workshop-title](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/workshop-title.png): This should be replaced with the name and the link to the OneStop registration.
+        ![the-date](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/the-date.png): This should be replaced with the date, time and location of the upcoming workshops. Make sure it to be correct and similar to the information on OneStop
+        ![content](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/content.png): should be replaced with the content of the workshop on the OneStop and The instructor's name should be attached to the email of the instructor.
         Here is a sample of the [Promotional email of Spring 2023](https://mailuc.sharepoint.com/:w:/r/sites/g-SciEngLibs-CodingWorkshopProjects/Shared%20Documents/Coding%20Workshops%20Team/Program%20Coordinator%20Projects/Email%20Sample/Emails%20Sample/Promotional%20Letter%20Spring%20Semester.docx?d=wb66bd877e87b4a7a86641a41fbe87934&csf=1&web=1&e=4e2f23)
 
 ## Preparing and sending reminder emails
@@ -212,9 +212,9 @@ Preparation:
 Steps:
 1. Get the email ready
 2. Click on the arrow-down sign next to the sending button
-![arrow-down](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\arrow-down.png)
+![arrow-down](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/arrow-down.png)
 3. Select "Schedule send". A modal will pop up and just choose how to set your email sent
-![schedule-send](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\schedule-send.png)
+![schedule-send](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/schedule-send.png)
 4. Choose "Custom time" if you want to have it sent at a specific time.
  
 ## Creating events on Outlook Calendar for workshops
@@ -225,9 +225,9 @@ Steps:
 1. Open Outlook and Calendar (https://outlook.office.com/calendar/view/month)
 2. Choose the date that you want to send the invitation
 3. Select New Event button to create new event
-![new-event](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\new-event.png)
+![new-event](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/new-event.png)
 4. Add the needed info for the upcoming workshop:
-![add-info](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\add-info.png)
+![add-info](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add-info.png)
     - Add a title: is to add the name of the workshop
     - Invite attendees: to paste the email of the attendees of the workshop
     - select the correct time and date for the workshop
