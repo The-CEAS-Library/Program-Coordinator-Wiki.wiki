@@ -257,7 +257,6 @@ About: Follow-up email should be sent at most 48 hours after the workshops are h
 Preparation:
  - Feedback Form
  - Attendee list from Sign-in sheets
- - 
 Steps:
   - Independent workshops:
     1. Input all the attendees from the sign-in sheets into separate excel files/pages to store the data
