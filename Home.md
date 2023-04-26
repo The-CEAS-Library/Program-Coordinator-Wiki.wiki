@@ -265,20 +265,19 @@ Steps:
 - Series workshops:
     Do the same thing as the independent workshops but make sure to use the master list which contain atendees for the whole series and send out the follow-up email for the whole series at once.
 ## Post-workshop stats
-Post-workshop stats include entering data of attendants from sign-in sheets collected from the workshops, cleaning raw data, and handling the attendant list.  From that, nice pivot tables and graphs can easily be created.
+Post-workshop stats include entering data of attendants from attendance form collected from the workshops, cleaning raw data, and handling the attendant list.  From that, nice pivot tables and graphs can easily be created.
  
-**First Step**: There are two ways to clean the database from the raw sign-in sheet
  
 1. Download the sign-up excel file for the workshop from OneStop, then compare it to the workshops' sign-in sheets to mark down the people who attended the seminar (using different colors). The sort function will be used after all only to keep and show the attendants in the workshops.
 Example: Python Series
  
-2. Manually input the data from the sign-in sheet into an excel file.
+1. Manually input the data from the sign-in sheet into an excel file.
  
 A Post-series excel summary file should include attending stats from 5 workshops in the series from the Introduction up to the Data Visualization. 
  
 A workshops stats page should be created once per month to generate the stats and workshops hosted during that month. Some nice tables and visualization should be created for further future reference.
  
-References: Stats of 2022
+References: [Stats of 2023](https://mailuc.sharepoint.com/:x:/r/sites/g-SciEngLibs-CodingWorkshopProjects/Shared%20Documents/Coding%20Workshops%20Team/Program%20Coordinator%20Projects/Attendees/Stats/Attendance%20Visualization%20Spring%202023.xlsx?d=wfe69763514854a91af5b87b626b03b50&csf=1&web=1&e=eLsFTH)
  
 ## Cleaning data for the nice table from the attendance list
 Step 1: Finish entering the raw entry data for the attendant list in the past workshops in the series. 
