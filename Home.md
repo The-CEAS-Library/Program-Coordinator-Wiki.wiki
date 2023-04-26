@@ -56,7 +56,7 @@ Some main tasks can be listed:
     * Click on Admin Section:
     ![admin-section](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/admin-section.png)
     * Hit "Course" Option to schedule new workshops belongs to the existed course / create new course
-    ![course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course.png)
+    ![courses(https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/courses.png)
     * Put the workshops' name on the keyword -> hit "Filter" Button.
     Take Python as an example
     ![filter](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/filter.png)
@@ -102,7 +102,7 @@ Some main tasks can be listed:
 1. Log in with your UC account and access the [OneStop Link](https://webapps2.uc.edu/ce/facdev/Workshops/Index/UCL_P)
 2. Click on Admin Section:
 3. Hit the "Course" Option to schedule new workshops belonging to the existing course / create a new course
-![course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course.png)
+![courses](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/courses.png)
 - The 'Add a course' button is to add a new course
 ![add-a-course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add-a-course.png)
 - The 'Add New Course' page pops up
