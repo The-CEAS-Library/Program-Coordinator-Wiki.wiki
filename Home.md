@@ -155,7 +155,7 @@ Use the [attendance combiner](https://github.com/The-CEAS-Library/Program-Coordi
    - Click on the arrow under "Send and collect responses" as below and choose " Anyone can respond". This allows people/ attendants to easily fill out the form without any sign-in step.
     [![anyone-can-respond](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/anyone-can-respond.png)](https://www.youtube.com/watch?v=9QZ0pZyXzgU)
    - Choose "shorten URL" to have a shorter link to send out. Scroll down to see the button below. It is the QR Code button.
-    [qr-code-generate](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/qr-code-generate.png)
+    ![qr-code-generate](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/qr-code-generate.png)
 
    - After clicking on that, hit Download button and send the png (image file) of the QR code to Kranthi to put it on the Workshop page.
     ![qr-code](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/qr-code.png)
