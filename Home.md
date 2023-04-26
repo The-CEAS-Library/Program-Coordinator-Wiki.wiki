@@ -77,7 +77,7 @@ Some main tasks can be listed:
             This section does not need changing since it is the original and basic information about the workshop (which belongs to the created course). Important: if you make any changes to this section during creating a workshop, it will make the same changes to the other existing workshops in the same course instead of creating just 1 new workshop with a new description.
         2. Workshop Info:
             1. *Category:*
-                ![category](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\category.png)
+                ![category](Instructional Images/category.png)
                 Click on 'Pick a Category' and make sure 'UC Libraries - Main campus Libraries' to be chosen
             2.  *Start & End Date & Time:*
                 ![start-end](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\start-end.png)
