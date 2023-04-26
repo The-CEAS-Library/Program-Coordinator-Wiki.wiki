@@ -104,7 +104,7 @@ Some main tasks can be listed:
 3. Hit the "Course" Option to schedule new workshops belonging to the existing course / create a new course
 ![course](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\course.png)
 - The 'Add a course' button is to add a new course
-![add-a-course](C:\Users\quoch\Downloads\Program-Coordinator-Wiki-main\Program-Coordinator-Wiki-main\add-a-course.png)
+![add-a-course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/add-a-course.png)
 - The 'Add New Course' page pops up
     - Course name: Filled with the name of the course
     - Course Type: Click 'Pick a Course Type' -> Scroll down and choose the last option 'Workshop'
