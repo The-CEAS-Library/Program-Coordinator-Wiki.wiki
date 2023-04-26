@@ -56,7 +56,7 @@ Some main tasks can be listed:
     * Click on Admin Section:
     ![admin-section](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/admin-section.png)
     * Hit "Course" Option to schedule new workshops belongs to the existed course / create new course
-    ![course-option](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course-option.png)
+    ![course](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/course.png)
     * Put the workshops' name on the keyword -> hit "Filter" Button.
     Take Python as an example
     ![filter](https://github.com/The-CEAS-Library/Program-Coordinator-Wiki/blob/0574f22ac5d8cc725c3de6aee63498fd7e4da14c/Instructional%20Images/filter.png)
